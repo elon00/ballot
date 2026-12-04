@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms ballot_reentrancy_blocked
+#print axioms ballot_underpaid_rejected
+#print axioms ballot_zero_owner_rejected
+#print axioms ballot_mint_preserves_cap
+#print axioms ballot_mint_conserves_supply_diff
+end LeanVerify
